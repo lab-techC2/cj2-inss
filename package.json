@@ -1,0 +1,16 @@
+{
+  "name": "cj2-inss-proxy",
+  "version": "1.0.0",
+  "description": "Proxy server para API Promosys — CJ2 Tech INSS",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^2.7.0",
+    "form-data": "^4.0.0",
+    "cors": "^2.8.5"
+  }
+}
